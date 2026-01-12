@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Device Discovery</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome</string>
+    <string name="login_subtitle">Sign in to discover devices on your network</string>
+    <string name="btn_sign_in_google">Sign in with Google</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="login_error">Authentication failed. Please try again.</string>
+    <string name="network_error">Network unavailable. Please check your connection.</string>
+    <string name="force_logout_message">Network unavailable during authentication. Please sign in again.</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Discovered Devices</string>
+    <string name="discovering">Discovering devices…</string>
+    <string name="no_devices_found">No devices found</string>
+    <string name="no_devices_hint">Make sure you\'re connected to Wi-Fi and try refreshing</string>
+    <string name="refresh">Refresh</string>
+    <string name="logout">Logout</string>
+    <string name="device_online">Online</string>
+    <string name="device_offline">Offline</string>
+    <string name="last_seen">Last seen: %s</string>
+    
+    <!-- Detail Screen -->
+    <string name="detail_title">Device Details</string>
+    <string name="device_info">Device Information</string>
+    <string name="ip_info">Public IP Information</string>
+    <string name="loading">Loading…</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="retry">Retry</string>
+    
+    <!-- IP Info Labels -->
+    <string name="label_ip_address">IP Address</string>
+    <string name="label_hostname">Hostname</string>
+    <string name="label_city">City</string>
+    <string name="label_region">Region</string>
+    <string name="label_country">Country</string>
+    <string name="label_location">Location</string>
+    <string name="label_organization">Organization</string>
+    <string name="label_postal">Postal Code</string>
+    <string name="label_timezone">Timezone</string>
+    <string name="label_company">Company</string>
+    <string name="label_carrier">Carrier/ISP</string>
+    <string name="label_device_name">Device Name</string>
+    <string name="label_device_ip">Device IP</string>
+    <string name="label_service_type">Service Type</string>
+    <string name="label_port">Port</string>
+    <string name="label_status">Status</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="unknown">Unknown</string>
+</resources>
